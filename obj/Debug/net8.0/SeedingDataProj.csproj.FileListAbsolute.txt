@@ -1,0 +1,14 @@
+C:\Users\USER\RiderProjects\SeedingDataProj\bin\Debug\net8.0\SeedingDataProj.exe
+C:\Users\USER\RiderProjects\SeedingDataProj\bin\Debug\net8.0\SeedingDataProj.deps.json
+C:\Users\USER\RiderProjects\SeedingDataProj\bin\Debug\net8.0\SeedingDataProj.runtimeconfig.json
+C:\Users\USER\RiderProjects\SeedingDataProj\bin\Debug\net8.0\SeedingDataProj.dll
+C:\Users\USER\RiderProjects\SeedingDataProj\bin\Debug\net8.0\SeedingDataProj.pdb
+C:\Users\USER\RiderProjects\SeedingDataProj\obj\Debug\net8.0\SeedingDataProj.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\RiderProjects\SeedingDataProj\obj\Debug\net8.0\SeedingDataProj.AssemblyInfoInputs.cache
+C:\Users\USER\RiderProjects\SeedingDataProj\obj\Debug\net8.0\SeedingDataProj.AssemblyInfo.cs
+C:\Users\USER\RiderProjects\SeedingDataProj\obj\Debug\net8.0\SeedingDataProj.csproj.CoreCompileInputs.cache
+C:\Users\USER\RiderProjects\SeedingDataProj\obj\Debug\net8.0\SeedingDataProj.dll
+C:\Users\USER\RiderProjects\SeedingDataProj\obj\Debug\net8.0\refint\SeedingDataProj.dll
+C:\Users\USER\RiderProjects\SeedingDataProj\obj\Debug\net8.0\SeedingDataProj.pdb
+C:\Users\USER\RiderProjects\SeedingDataProj\obj\Debug\net8.0\SeedingDataProj.genruntimeconfig.cache
+C:\Users\USER\RiderProjects\SeedingDataProj\obj\Debug\net8.0\ref\SeedingDataProj.dll
